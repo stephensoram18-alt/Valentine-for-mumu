@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MuMu 💘 Stephen</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      max-width: 420px;
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+
+    button {
+      font-size: 18px;
+      padding: 10px 22px;
+      margin: 10px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+
+    #yes {
+      background-color: #ff4d6d;
+      color: white;
+    }
+
+    #no {
+      background-color: #ccc;
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>MuMu 💕</h1>
+    <p>
+      From the moment you came into my life, everything felt brighter and happier.
+    </p>
+    <p>
+      You mean more to me than words can explain.
+    </p>
+    <h2>Would you be my Valentine? 💘</h2>
+
+    <button id="yes" onclick="yesClicked()">Yes 💖</button>
+    <button id="no" onmouseover="moveNo()">No 🙃</button>
+  </div>
+
+  <script>
+    function yesClicked() {
+      document.body.innerHTML = `
+        <div class="card">
+          <h1>YAYYY MU MU!!! 🥰💖</h1>
+          <p>You just made me the happiest Stephen alive 😘</p>
+          <p>Happy Valentine’s Day, my love ❤️</p>
+        </div>
+      `;
+    }
+
+    function moveNo() {
+      const noBtn = document.getElementById("no");
+      noBtn.style.top = Math.random() * (window.innerHeight - 50) + "px";
+      noBtn.style.left = Math.random() * (window.innerWidth - 80) + "px";
+    }
+  </script>
+</body>
+</html>
